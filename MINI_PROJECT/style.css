@@ -1,0 +1,55 @@
+/* Reset dan Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Container */
+.container {
+    padding: 20px;
+}
+
+/* Profile Card */
+.profile-card {
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    padding: 40px 30px;
+    text-align: center;
+}
+
+/* Profile Image */
+.profile-image {
+    margin-bottom: 20px;
+}
+
+.profile-image img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #667eea;
+}
+
+/* Profile Info */
+.profile-name {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.profile-description {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.6;
+}
